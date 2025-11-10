@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "373573109217",
+    "project_id": "wide-36318",
+    "storage_bucket": "wide-36318.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:373573109217:android:52f821d1806fb6c6477ea0",
+        "android_client_info": {
+          "package_name": "com.wide.delivery"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDj-RE5VpJq8LcAfk7PoEyWZG1MaUV4oVg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:373573109217:android:16d33428b0267f03477ea0",
+        "android_client_info": {
+          "package_name": "com.wide.user"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDj-RE5VpJq8LcAfk7PoEyWZG1MaUV4oVg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:373573109217:android:6c4fc63234b5b0aa477ea0",
+        "android_client_info": {
+          "package_name": "com.wide.vendor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDj-RE5VpJq8LcAfk7PoEyWZG1MaUV4oVg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
